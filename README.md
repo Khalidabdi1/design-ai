@@ -13,7 +13,7 @@ If you are looking for:
 
 this repo is built for exactly that workflow.
 
-![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-300-10b981?style=classic)
+![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-307-10b981?style=classic)
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -149,6 +149,7 @@ If you want high-signal examples first, start with:
 - [Craft](design-md/craft/DESIGN.md)
 - [Readwise](design-md/readwise/DESIGN.md)
 - [Sketch](design-md/sketch/DESIGN.md)
+- [WordPress](design-md/wordpress/DESIGN.md)
 - [Spline](design-md/spline/DESIGN.md)
 - [Rive](design-md/rive/DESIGN.md)
 - [Kickstarter](design-md/kickstarter/DESIGN.md)
@@ -287,6 +288,7 @@ If you want high-signal examples first, start with:
 - [Hoppscotch](design-md/hoppscotch/DESIGN.md)
 - [Todoist](design-md/todoist/DESIGN.md)
 - [Evernote](design-md/evernote/DESIGN.md)
+- [Prisma](design-md/prisma/DESIGN.md)
 
 ### Finance, Payments & Crypto
 
@@ -312,6 +314,7 @@ If you want high-signal examples first, start with:
 - [Paddle](design-md/paddle/DESIGN.md)
 - [Ramp](design-md/ramp/DESIGN.md)
 - [Lemon Squeezy](design-md/lemonsqueezy/DESIGN.md)
+- [OpenSea](design-md/opensea/DESIGN.md)
 
 ### AI & Emerging Tech
 
@@ -334,6 +337,7 @@ If you want high-signal examples first, start with:
 - [Midjourney](design-md/midjourney/DESIGN.md)
 - [Pika](design-md/pika/DESIGN.md)
 - [Together AI](design-md/togetherai/DESIGN.md)
+- [Stability AI](design-md/stabilityai/DESIGN.md)
 
 ### Education & Learning
 
@@ -410,6 +414,7 @@ If you want high-signal examples first, start with:
 - [New Relic](design-md/newrelic/DESIGN.md)
 - [Weaviate](design-md/weaviate/DESIGN.md)
 - [ClickHouse](design-md/clickhouse/DESIGN.md)
+- [Pulumi](design-md/pulumi/DESIGN.md)
 
 ### Business, Operations & Workplace Software
 
@@ -438,6 +443,8 @@ If you want high-signal examples first, start with:
 - [BambooHR](design-md/bamboohr/DESIGN.md)
 - [Freshdesk](design-md/freshdesk/DESIGN.md)
 - [Lattice](design-md/lattice/DESIGN.md)
+- [Braze](design-md/braze/DESIGN.md)
+- [Klaviyo](design-md/klaviyo/DESIGN.md)
 
 ### More Brands & Platforms
 
