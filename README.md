@@ -13,7 +13,7 @@ If you are looking for:
 
 this repo is built for exactly that workflow.
 
-![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-307-10b981?style=classic)
+![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-312-10b981?style=classic)
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -195,6 +195,7 @@ If you want high-signal examples first, start with:
 - [YouTube](design-md/youtube/DESIGN.md)
 - [Roblox](design-md/roblox/DESIGN.md)
 - [SoundCloud](design-md/soundcloud/DESIGN.md)
+- [Hulu](design-md/hulu/DESIGN.md)
 
 ### Developer Tools, Productivity & SaaS
 
@@ -289,6 +290,8 @@ If you want high-signal examples first, start with:
 - [Todoist](design-md/todoist/DESIGN.md)
 - [Evernote](design-md/evernote/DESIGN.md)
 - [Prisma](design-md/prisma/DESIGN.md)
+- [Gamma](design-md/gamma/DESIGN.md)
+- [CodeSandbox](design-md/codesandbox/DESIGN.md)
 
 ### Finance, Payments & Crypto
 
@@ -345,6 +348,7 @@ If you want high-signal examples first, start with:
 - [Duolingo](design-md/duolingo/DESIGN.md)
 - [Kaggle](design-md/kaggle/DESIGN.md)
 - [Udemy](design-md/udemy/DESIGN.md)
+- [Khan Academy](design-md/khanacademy/DESIGN.md)
 
 ### Consumer Technology
 
@@ -376,6 +380,7 @@ If you want high-signal examples first, start with:
 - [Peloton](design-md/peloton/DESIGN.md)
 - [Strava](design-md/strava/DESIGN.md)
 - [Headspace](design-md/headspace/DESIGN.md)
+- [Calm](design-md/calm/DESIGN.md)
 - [Nothing](design-md/nothing/DESIGN.md)
 
 ### Enterprise, Cloud & Infrastructure
