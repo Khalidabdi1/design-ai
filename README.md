@@ -13,7 +13,7 @@ If you are looking for:
 
 this repo is built for exactly that workflow.
 
-![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-312-10b981?style=classic)
+![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-317-10b981?style=classic)
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -196,6 +196,8 @@ If you want high-signal examples first, start with:
 - [Roblox](design-md/roblox/DESIGN.md)
 - [SoundCloud](design-md/soundcloud/DESIGN.md)
 - [Hulu](design-md/hulu/DESIGN.md)
+- [Disney+](design-md/disneyplus/DESIGN.md)
+- [Plex](design-md/plex/DESIGN.md)
 
 ### Developer Tools, Productivity & SaaS
 
@@ -341,6 +343,7 @@ If you want high-signal examples first, start with:
 - [Pika](design-md/pika/DESIGN.md)
 - [Together AI](design-md/togetherai/DESIGN.md)
 - [Stability AI](design-md/stabilityai/DESIGN.md)
+- [Suno](design-md/suno/DESIGN.md)
 
 ### Education & Learning
 
@@ -450,6 +453,7 @@ If you want high-signal examples first, start with:
 - [Lattice](design-md/lattice/DESIGN.md)
 - [Braze](design-md/braze/DESIGN.md)
 - [Klaviyo](design-md/klaviyo/DESIGN.md)
+- [Zoho](design-md/zoho/DESIGN.md)
 
 ### More Brands & Platforms
 
@@ -463,6 +467,7 @@ If you want high-signal examples first, start with:
 - [Twilio](design-md/twilio/DESIGN.md)
 - [Unity](design-md/unity/DESIGN.md)
 - [Wix](design-md/wix/DESIGN.md)
+- [Luma](design-md/luma/DESIGN.md)
 
 ---
 
