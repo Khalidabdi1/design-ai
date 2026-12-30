@@ -13,7 +13,7 @@ If you are looking for:
 
 this repo is built for exactly that workflow.
 
-![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-317-10b981?style=classic)
+![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-322-10b981?style=classic)
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -132,6 +132,7 @@ If you want high-signal examples first, start with:
 - [Bluesky](design-md/bluesky/DESIGN.md)
 - [Instagram](design-md/instagram/DESIGN.md)
 - [WhatsApp](design-md/whatsapp/DESIGN.md)
+- [Signal](design-md/signal/DESIGN.md)
 
 ### Creative & Creator Platforms
 
@@ -198,6 +199,8 @@ If you want high-signal examples first, start with:
 - [Hulu](design-md/hulu/DESIGN.md)
 - [Disney+](design-md/disneyplus/DESIGN.md)
 - [Plex](design-md/plex/DESIGN.md)
+- [Max](design-md/max/DESIGN.md)
+- [EA](design-md/ea/DESIGN.md)
 
 ### Developer Tools, Productivity & SaaS
 
@@ -294,6 +297,7 @@ If you want high-signal examples first, start with:
 - [Prisma](design-md/prisma/DESIGN.md)
 - [Gamma](design-md/gamma/DESIGN.md)
 - [CodeSandbox](design-md/codesandbox/DESIGN.md)
+- [Gitpod](design-md/gitpod/DESIGN.md)
 
 ### Finance, Payments & Crypto
 
@@ -352,6 +356,7 @@ If you want high-signal examples first, start with:
 - [Kaggle](design-md/kaggle/DESIGN.md)
 - [Udemy](design-md/udemy/DESIGN.md)
 - [Khan Academy](design-md/khanacademy/DESIGN.md)
+- [Codecademy](design-md/codecademy/DESIGN.md)
 
 ### Consumer Technology
 
