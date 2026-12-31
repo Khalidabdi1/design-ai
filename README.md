@@ -13,7 +13,7 @@ If you are looking for:
 
 this repo is built for exactly that workflow.
 
-![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-322-10b981?style=classic)
+![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-327-10b981?style=classic)
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -324,6 +324,7 @@ If you want high-signal examples first, start with:
 - [Ramp](design-md/ramp/DESIGN.md)
 - [Lemon Squeezy](design-md/lemonsqueezy/DESIGN.md)
 - [OpenSea](design-md/opensea/DESIGN.md)
+- [Cash App](design-md/cashapp/DESIGN.md)
 
 ### AI & Emerging Tech
 
@@ -348,6 +349,8 @@ If you want high-signal examples first, start with:
 - [Together AI](design-md/togetherai/DESIGN.md)
 - [Stability AI](design-md/stabilityai/DESIGN.md)
 - [Suno](design-md/suno/DESIGN.md)
+- [HeyGen](design-md/heygen/DESIGN.md)
+- [Synthesia](design-md/synthesia/DESIGN.md)
 
 ### Education & Learning
 
@@ -390,6 +393,8 @@ If you want high-signal examples first, start with:
 - [Headspace](design-md/headspace/DESIGN.md)
 - [Calm](design-md/calm/DESIGN.md)
 - [Nothing](design-md/nothing/DESIGN.md)
+- [Adidas](design-md/adidas/DESIGN.md)
+- [Lululemon](design-md/lululemon/DESIGN.md)
 
 ### Enterprise, Cloud & Infrastructure
 
