@@ -13,7 +13,7 @@ If you are looking for:
 
 this repo is built for exactly that workflow.
 
-![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-327-10b981?style=classic)
+![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-333-10b981?style=classic)
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -325,6 +325,7 @@ If you want high-signal examples first, start with:
 - [Lemon Squeezy](design-md/lemonsqueezy/DESIGN.md)
 - [OpenSea](design-md/opensea/DESIGN.md)
 - [Cash App](design-md/cashapp/DESIGN.md)
+- [Binance](design-md/binance/DESIGN.md)
 
 ### AI & Emerging Tech
 
@@ -351,6 +352,7 @@ If you want high-signal examples first, start with:
 - [Suno](design-md/suno/DESIGN.md)
 - [HeyGen](design-md/heygen/DESIGN.md)
 - [Synthesia](design-md/synthesia/DESIGN.md)
+- [Riot Games](design-md/riotgames/DESIGN.md)
 
 ### Education & Learning
 
@@ -395,6 +397,8 @@ If you want high-signal examples first, start with:
 - [Nothing](design-md/nothing/DESIGN.md)
 - [Adidas](design-md/adidas/DESIGN.md)
 - [Lululemon](design-md/lululemon/DESIGN.md)
+- [BMW](design-md/bmw/DESIGN.md)
+- [Sephora](design-md/sephora/DESIGN.md)
 
 ### Enterprise, Cloud & Infrastructure
 
@@ -478,6 +482,8 @@ If you want high-signal examples first, start with:
 - [Unity](design-md/unity/DESIGN.md)
 - [Wix](design-md/wix/DESIGN.md)
 - [Luma](design-md/luma/DESIGN.md)
+- [Yelp](design-md/yelp/DESIGN.md)
+- [Chipotle](design-md/chipotle/DESIGN.md)
 
 ---
 
